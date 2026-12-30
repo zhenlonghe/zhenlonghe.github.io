@@ -6,152 +6,157 @@
     "colorMeta": {
       "paper": {
         "role": "neutral",
-        "displayName": "米纸",
-        "canonical": "oklch(0.972 0.006 82)",
+        "displayName": "白纸",
+        "canonical": "oklch(1 0 0)",
         "tonalRamp": [
-          "oklch(0.26 0.02 82)",
-          "oklch(0.38 0.018 82)",
-          "oklch(0.5 0.016 82)",
-          "oklch(0.62 0.014 82)",
-          "oklch(0.74 0.012 82)",
-          "oklch(0.86 0.01 82)",
-          "oklch(0.945 0.008 82)",
-          "oklch(0.972 0.006 82)"
+          "oklch(0.26 0.02 248)",
+          "oklch(0.38 0.018 248)",
+          "oklch(0.5 0.016 248)",
+          "oklch(0.62 0.014 248)",
+          "oklch(0.74 0.012 248)",
+          "oklch(0.86 0.01 248)",
+          "oklch(0.945 0.008 248)",
+          "oklch(0.972 0.006 248)"
         ]
       },
       "surface": {
         "role": "neutral",
         "displayName": "浅一层",
-        "canonical": "oklch(0.945 0.008 82)",
+        "canonical": "oklch(0.975 0.004 240)",
         "tonalRamp": [
-          "oklch(0.26 0.02 82)",
-          "oklch(0.38 0.018 82)",
-          "oklch(0.5 0.016 82)",
-          "oklch(0.62 0.014 82)",
-          "oklch(0.74 0.012 82)",
-          "oklch(0.86 0.01 82)",
-          "oklch(0.925 0.01 82)",
-          "oklch(0.945 0.008 82)"
+          "oklch(0.26 0.02 248)",
+          "oklch(0.38 0.018 248)",
+          "oklch(0.5 0.016 248)",
+          "oklch(0.62 0.014 248)",
+          "oklch(0.74 0.012 248)",
+          "oklch(0.86 0.01 248)",
+          "oklch(0.925 0.01 248)",
+          "oklch(0.945 0.008 248)"
         ]
       },
       "surface-high": {
         "role": "neutral",
         "displayName": "再浅一层",
-        "canonical": "oklch(0.925 0.01 82)",
+        "canonical": "oklch(0.95 0.006 240)",
         "tonalRamp": [
-          "oklch(0.26 0.02 82)",
-          "oklch(0.38 0.018 82)",
-          "oklch(0.5 0.016 82)",
-          "oklch(0.62 0.014 82)",
-          "oklch(0.74 0.012 82)",
-          "oklch(0.86 0.01 82)",
-          "oklch(0.9 0.01 82)",
-          "oklch(0.925 0.01 82)"
+          "oklch(0.26 0.02 248)",
+          "oklch(0.38 0.018 248)",
+          "oklch(0.5 0.016 248)",
+          "oklch(0.62 0.014 248)",
+          "oklch(0.74 0.012 248)",
+          "oklch(0.86 0.01 248)",
+          "oklch(0.9 0.01 248)",
+          "oklch(0.925 0.01 248)"
         ]
       },
       "line": {
         "role": "neutral",
         "displayName": "细线",
-        "canonical": "oklch(0.88 0.01 82)",
+        "canonical": "oklch(0.93 0.006 240)",
         "tonalRamp": [
-          "oklch(0.26 0.014 82)",
-          "oklch(0.38 0.014 82)",
-          "oklch(0.5 0.014 82)",
-          "oklch(0.62 0.012 82)",
-          "oklch(0.74 0.012 82)",
-          "oklch(0.82 0.012 82)",
-          "oklch(0.88 0.01 82)",
-          "oklch(0.94 0.008 82)"
+          "oklch(0.26 0.014 248)",
+          "oklch(0.38 0.014 248)",
+          "oklch(0.5 0.014 248)",
+          "oklch(0.62 0.012 248)",
+          "oklch(0.74 0.012 248)",
+          "oklch(0.82 0.012 248)",
+          "oklch(0.88 0.01 248)",
+          "oklch(0.94 0.008 248)"
         ]
       },
       "line-strong": {
         "role": "neutral",
         "displayName": "稍重的线",
-        "canonical": "oklch(0.78 0.014 82)",
+        "canonical": "oklch(0.82 0.012 245)",
         "tonalRamp": [
-          "oklch(0.26 0.014 82)",
-          "oklch(0.38 0.014 82)",
-          "oklch(0.5 0.014 82)",
-          "oklch(0.62 0.014 82)",
-          "oklch(0.7 0.014 82)",
-          "oklch(0.78 0.014 82)",
-          "oklch(0.88 0.01 82)",
-          "oklch(0.94 0.008 82)"
+          "oklch(0.26 0.014 248)",
+          "oklch(0.38 0.014 248)",
+          "oklch(0.5 0.014 248)",
+          "oklch(0.62 0.014 248)",
+          "oklch(0.7 0.014 248)",
+          "oklch(0.78 0.014 248)",
+          "oklch(0.88 0.01 248)",
+          "oklch(0.94 0.008 248)"
         ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "暖墨",
-        "canonical": "oklch(0.26 0.02 50)",
+        "displayName": "深墨",
+        "canonical": "oklch(0.26 0.014 250)",
         "tonalRamp": [
-          "oklch(0.18 0.022 50)",
-          "oklch(0.26 0.02 50)",
-          "oklch(0.34 0.018 50)",
-          "oklch(0.4 0.016 50)",
-          "oklch(0.46 0.014 50)",
-          "oklch(0.62 0.012 50)",
-          "oklch(0.78 0.01 50)",
-          "oklch(0.94 0.008 50)"
+          "oklch(0.18 0.022 248)",
+          "oklch(0.26 0.02 248)",
+          "oklch(0.34 0.018 248)",
+          "oklch(0.4 0.016 248)",
+          "oklch(0.46 0.014 248)",
+          "oklch(0.62 0.012 248)",
+          "oklch(0.78 0.01 248)",
+          "oklch(0.94 0.008 248)"
         ]
+      },
+      "ink-body": {
+        "role": "neutral",
+        "displayName": "正文墨",
+        "canonical": "oklch(0.4 0.018 250)"
       },
       "ink-muted": {
         "role": "neutral",
         "displayName": "次墨",
-        "canonical": "oklch(0.4 0.016 50)",
+        "canonical": "oklch(0.48 0.02 248)",
         "tonalRamp": [
-          "oklch(0.18 0.02 50)",
-          "oklch(0.26 0.02 50)",
-          "oklch(0.34 0.018 50)",
-          "oklch(0.4 0.016 50)",
-          "oklch(0.46 0.014 50)",
-          "oklch(0.62 0.012 50)",
-          "oklch(0.78 0.01 50)",
-          "oklch(0.94 0.008 50)"
+          "oklch(0.18 0.02 248)",
+          "oklch(0.26 0.02 248)",
+          "oklch(0.34 0.018 248)",
+          "oklch(0.4 0.016 248)",
+          "oklch(0.46 0.014 248)",
+          "oklch(0.62 0.012 248)",
+          "oklch(0.78 0.01 248)",
+          "oklch(0.94 0.008 248)"
         ]
       },
       "ink-faint": {
         "role": "neutral",
         "displayName": "淡墨",
-        "canonical": "oklch(0.46 0.014 50)",
+        "canonical": "oklch(0.54 0.02 246)",
         "tonalRamp": [
-          "oklch(0.18 0.02 50)",
-          "oklch(0.26 0.02 50)",
-          "oklch(0.34 0.018 50)",
-          "oklch(0.4 0.016 50)",
-          "oklch(0.46 0.014 50)",
-          "oklch(0.62 0.012 50)",
-          "oklch(0.78 0.01 50)",
-          "oklch(0.94 0.008 50)"
+          "oklch(0.18 0.02 248)",
+          "oklch(0.26 0.02 248)",
+          "oklch(0.34 0.018 248)",
+          "oklch(0.4 0.016 248)",
+          "oklch(0.46 0.014 248)",
+          "oklch(0.62 0.012 248)",
+          "oklch(0.78 0.01 248)",
+          "oklch(0.94 0.008 248)"
         ]
       },
       "accent": {
         "role": "primary",
-        "displayName": "墨蓝",
-        "canonical": "oklch(0.38 0.06 248)",
+        "displayName": "青蓝",
+        "canonical": "oklch(0.5 0.075 232)",
         "tonalRamp": [
-          "oklch(0.22 0.07 248)",
-          "oklch(0.32 0.07 248)",
-          "oklch(0.38 0.06 248)",
-          "oklch(0.48 0.055 248)",
-          "oklch(0.58 0.045 248)",
-          "oklch(0.7 0.03 248)",
-          "oklch(0.84 0.018 248)",
-          "oklch(0.94 0.01 248)"
+          "oklch(0.22 0.07 232)",
+          "oklch(0.32 0.07 232)",
+          "oklch(0.38 0.06 232)",
+          "oklch(0.48 0.055 232)",
+          "oklch(0.58 0.045 232)",
+          "oklch(0.7 0.03 232)",
+          "oklch(0.84 0.018 232)",
+          "oklch(0.94 0.01 232)"
         ]
       },
       "accent-hot": {
         "role": "primary",
-        "displayName": "更深的墨蓝",
-        "canonical": "oklch(0.32 0.07 248)",
+        "displayName": "更深的青蓝",
+        "canonical": "oklch(0.41 0.075 234)",
         "tonalRamp": [
-          "oklch(0.18 0.07 248)",
-          "oklch(0.26 0.07 248)",
-          "oklch(0.32 0.07 248)",
-          "oklch(0.38 0.06 248)",
-          "oklch(0.48 0.055 248)",
-          "oklch(0.62 0.04 248)",
-          "oklch(0.78 0.02 248)",
-          "oklch(0.92 0.01 248)"
+          "oklch(0.18 0.07 232)",
+          "oklch(0.26 0.07 232)",
+          "oklch(0.32 0.07 232)",
+          "oklch(0.38 0.06 232)",
+          "oklch(0.48 0.055 232)",
+          "oklch(0.62 0.04 232)",
+          "oklch(0.78 0.02 232)",
+          "oklch(0.92 0.01 232)"
         ]
       }
     },
@@ -185,7 +190,7 @@
       "refersTo": "nav-link",
       "description": "页眉文字导航。当前页用下划线，不用图标圈。",
       "html": "<nav class=\"ds-nav\" aria-label=\"站点导航\"><a href=\"#\">归档</a><a href=\"#\" aria-current=\"page\">标签</a><a href=\"#\">关于</a><a href=\"#\">RSS</a></nav>",
-      "css": ".ds-nav { display: flex; gap: 1.15rem; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; font-size: 0.95rem; } .ds-nav a { color: oklch(0.4 0.016 50); text-decoration: none; } .ds-nav a:hover { color: oklch(0.26 0.02 50); } .ds-nav a[aria-current=\"page\"] { color: oklch(0.26 0.02 50); text-decoration: underline; text-underline-offset: 0.28em; }"
+      "css": ".ds-nav { display: flex; gap: 1.15rem; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; font-size: 0.95rem; } .ds-nav a { color: oklch(0.48 0.02 248); text-decoration: none; } .ds-nav a:hover { color: oklch(0.26 0.014 250); } .ds-nav a[aria-current=\"page\"] { color: oklch(0.26 0.014 250); text-decoration: underline; text-underline-offset: 0.28em; }"
     },
     {
       "name": "Listing Link",
@@ -193,7 +198,7 @@
       "refersTo": "listing-link",
       "description": "归档和近期列表的一行：日期加标题。",
       "html": "<a class=\"ds-listing\" href=\"#\"><time>05-07</time><span>中年幻灭</span></a>",
-      "css": ".ds-listing { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1.15rem; padding: 0.8rem 0; border-bottom: 1px solid oklch(0.88 0.01 82); color: oklch(0.26 0.02 50); text-decoration: none; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; } .ds-listing time { font-family: \"Commit Mono\", ui-monospace, monospace; font-size: 0.82rem; color: oklch(0.46 0.014 50); } .ds-listing:hover span { color: oklch(0.38 0.06 248); }"
+      "css": ".ds-listing { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1.15rem; padding: 0.8rem 0; border-bottom: 1px solid oklch(0.93 0.006 240); color: oklch(0.26 0.014 250); text-decoration: none; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; } .ds-listing time { font-family: \"Commit Mono\", ui-monospace, monospace; font-size: 0.82rem; color: oklch(0.54 0.02 246); } .ds-listing:hover span { color: oklch(0.5 0.075 232); }"
     },
     {
       "name": "Tag",
@@ -201,7 +206,7 @@
       "refersTo": "nav-link",
       "description": "纯文字标签。选中用下划线，不用填色胶囊。",
       "html": "<button class=\"ds-tag\" type=\"button\" aria-pressed=\"true\">记事<span>3</span></button>",
-      "css": ".ds-tag { background: none; border: 0; padding: 0.2rem 0; color: oklch(0.26 0.02 50); font: 600 0.95rem \"OPPO Sans\", \"PingFang SC\", sans-serif; text-decoration: underline; text-underline-offset: 0.28em; cursor: pointer; } .ds-tag span { margin-left: 0.3rem; color: oklch(0.4 0.016 50); font-family: \"Commit Mono\", ui-monospace, monospace; font-size: 0.78rem; font-weight: 400; }"
+      "css": ".ds-tag { background: none; border: 0; padding: 0.2rem 0; color: oklch(0.26 0.014 250); font: 600 0.95rem \"OPPO Sans\", \"PingFang SC\", sans-serif; text-decoration: underline; text-underline-offset: 0.28em; cursor: pointer; } .ds-tag span { margin-left: 0.3rem; color: oklch(0.48 0.02 248); font-family: \"Commit Mono\", ui-monospace, monospace; font-size: 0.78rem; font-weight: 400; }"
     },
     {
       "name": "Copy Button",
@@ -209,7 +214,7 @@
       "refersTo": "copy-button",
       "description": "代码块右上角的小方复制按钮，常驻可见。",
       "html": "<button class=\"ds-copy\" type=\"button\" aria-label=\"复制这段代码\"><svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"2\"/><path d=\"M5 15V6a2 2 0 0 1 2-2h9\"/></svg></button>",
-      "css": ".ds-copy { width: 1.7rem; height: 1.7rem; display: inline-flex; align-items: center; justify-content: center; border: 1px solid oklch(0.88 0.01 82); border-radius: 0.2rem; background: oklch(0.972 0.006 82); color: oklch(0.46 0.014 50); cursor: pointer; } .ds-copy:hover, .ds-copy:focus-visible { color: oklch(0.26 0.02 50); border-color: oklch(0.78 0.014 82); outline: 2px solid oklch(0.38 0.06 248); outline-offset: 3px; }"
+      "css": ".ds-copy { width: 1.7rem; height: 1.7rem; display: inline-flex; align-items: center; justify-content: center; border: 1px solid oklch(0.93 0.006 240); border-radius: 0.2rem; background: oklch(1 0 0); color: oklch(0.54 0.02 246); cursor: pointer; } .ds-copy:hover, .ds-copy:focus-visible { color: oklch(0.26 0.014 250); border-color: oklch(0.82 0.012 245); outline: 2px solid oklch(0.5 0.075 232); outline-offset: 3px; }"
     },
     {
       "name": "Post Nav Link",
@@ -217,14 +222,14 @@
       "refersTo": "listing-link",
       "description": "文末上一篇 / 下一篇，纯文字，不要卡片。",
       "html": "<a class=\"ds-post-nav\" href=\"#\"><span class=\"dir\">上一篇</span><span class=\"title\">疲惫的周末</span></a>",
-      "css": ".ds-post-nav { display: flex; flex-direction: column; gap: 0.25rem; color: oklch(0.26 0.02 50); text-decoration: none; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; } .ds-post-nav .dir { color: oklch(0.46 0.014 50); font-size: 0.82rem; } .ds-post-nav .title { font-size: 1rem; line-height: 1.5; } .ds-post-nav:hover .title { color: oklch(0.38 0.06 248); }"
+      "css": ".ds-post-nav { display: flex; flex-direction: column; gap: 0.25rem; color: oklch(0.26 0.014 250); text-decoration: none; font-family: \"OPPO Sans\", \"PingFang SC\", sans-serif; } .ds-post-nav .dir { color: oklch(0.54 0.02 246); font-size: 0.82rem; } .ds-post-nav .title { font-size: 1rem; line-height: 1.5; } .ds-post-nav:hover .title { color: oklch(0.5 0.075 232); }"
     }
   ],
   "narrative": {
     "northStar": "未涂布的纸页",
-    "overview": "这是一个给中文读者夜间或通勤阅读的个人档案。页面像一张未涂布的纸摊在桌上：淡底、近黑墨、一栏正文、几乎没有装饰。气质来自字号、行距和空白，不来自渐变、卡片或图标按钮。页框（站名、文字导航、底色、标题、代码块）承担身份；阅读栏保持安静。链接用安静的墨蓝，从不用高饱和强调色撑场。",
+    "overview": "这是一个给中文读者夜间或通勤阅读的个人档案。页面像一张未涂布的纸摊在桌上：白底、冷蓝灰墨、一栏正文、几乎没有装饰。气质来自字号、行距和空白，不来自渐变、卡片或图标按钮。页框（站名、文字导航、底色、标题、代码块）承担身份；阅读栏保持安静。链接用安静的青蓝，从不用高饱和强调色撑场。",
     "keyCharacteristics": [
-      "浅色纸面，不是纯白，也不是奶油底配陶土红",
+      "纯白底，灰阶统一偏冷蓝灰，不用暖色纸面",
       "一栏排版，量度线页眉、正文、页脚共用",
       "导航、标签、社交、上下篇全是文字，不是胶囊或圆形按钮",
       "正文中英文共用自托管 OPPO Sans；缺字落到系统黑体；代码才用等宽"

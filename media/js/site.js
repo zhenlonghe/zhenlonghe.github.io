@@ -199,7 +199,7 @@
       var theme = mode === 'system' ? systemTheme() : mode;
       root.dataset.mode = mode;
       root.dataset.theme = theme;
-      if (lightMeta) lightMeta.setAttribute('content', theme === 'dark' ? '#2c2924' : '#f8f5f1');
+      if (lightMeta) lightMeta.setAttribute('content', theme === 'dark' ? '#181c21' : '#ffffff');
       if (darkMeta) darkMeta.disabled = true;
       var next = ORDER[(ORDER.indexOf(mode) + 1) % ORDER.length];
       button.setAttribute('aria-label', '外观：' + LABEL[mode] + '，点按切换为' + LABEL[next]);
